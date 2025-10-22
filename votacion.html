@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Votación en Línea - AssemblyHub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="admin-header">
+    <h1>Votación en Línea</h1>
+  </header>
+
+  <main class="votacion-main">
+    <section class="votacion-section">
+      <h2 id="nombreAsamblea">Asamblea</h2>
+      <p id="contadorPreguntas">Pregunta 1 de 1</p>
+
+      <div id="panelPregunta">
+        <h3 id="textoPregunta">Cargando pregunta...</h3>
+        <div id="opciones" class="opciones"></div>
+      </div>
+
+      <p id="tiempoRestante">Tiempo restante: 60s</p>
+      <button id="btnConfirmar" disabled>Confirmar Voto</button>
+      <button id="btnResultados" class="btn-secondary">Ver resultados en vivo</button>
+
+
+      <p id="msgVoto" class="msg"></p>
+      <p id="estadoVotacion">Estado: Activa</p>
+    </section>
+  </main>
+
+  <script src="votacion.js"></script>
+</body>
+</html>

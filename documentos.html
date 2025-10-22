@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validación de Documentos - AssemblyHub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="admin-header">
+    <h1>Validación de Documentos</h1>
+  </header>
+
+  <main class="admin-main">
+    <section class="docs-section">
+      <h2>Documentos Pendientes</h2>
+
+      <table class="docs-table">
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Tipo</th>
+            <th>Fecha de carga</th>
+            <th>Usuario</th>
+            <th>Vista previa</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tabla-documentos">
+          <!-- Aquí se cargarán los documentos dinámicamente -->
+        </tbody>
+      </table>
+
+      <p class="msg" id="msg-docs"></p>
+    </section>
+
+    <!-- Modal para validar -->
+    <div class="modal" id="modal-validacion">
+      <div class="modal-content">
+        <h3>Validar Documento</h3>
+        <p><strong>Nombre:</strong> <span id="doc-nombre"></span></p>
+        <p><strong>Tipo:</strong> <span id="doc-tipo"></span></p>
+        <p><strong>Usuario:</strong> <span id="doc-usuario"></span></p>
+
+        <iframe id="doc-vista-previa" width="100%" height="300px"></iframe>
+
+        <label for="observaciones">Observaciones (requerido si se rechaza):</label>
+        <textarea id="observaciones" placeholder="Escriba sus observaciones..."></textarea>
+
+        <div class="modal-actions">
+          <button id="aprobar">Aprobar</button>
+          <button id="rechazar">Rechazar</button>
+          <button id="cerrar-modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="documentos.js"></script>
+</body>
+</html>

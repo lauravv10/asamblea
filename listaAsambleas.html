@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Listado de Asambleas - AssemblyHub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <section id="listaAsambleas" class="panel">
+    <div class="asambleas-container">
+      <h1 class="title">Asambleas y Votaciones</h1>
+      <div class="card">
+        <table id="tabla-asambleas">
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Descripción</th>
+              <th>Fecha inicio</th>
+              <th>Fecha cierre</th>
+              <th>Tipo</th>
+              <th>Estado</th>
+              <th>Acción</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Se cargan dinámicamente -->
+          </tbody>
+        </table>
+        <button id="btnVolver">Volver al Panel</button>
+        <p class="msg" id="msg-asambleas"></p>
+      </div>
+    </div>
+  </section>
+
+  <script src="listaAsambleas.js"></script>
+</body>
+</html>

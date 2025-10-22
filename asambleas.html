@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crear Asamblea - AssemblyHub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <section id="asambleas" class="panel">
+    <div class="asamblea-container">
+      <h1 class="title">Crear Asamblea</h1>
+      <div class="card">
+        <form id="form-asamblea">
+          <input name="nombre" type="text" placeholder="Nombre de la asamblea *" required />
+
+          <textarea name="descripcion" placeholder="Descripción o agenda del evento"></textarea>
+
+          <label>Fecha y hora de inicio *</label>
+          <input name="fechaInicio" type="datetime-local" required />
+
+          <label>Fecha y hora de cierre *</label>
+          <input name="fechaCierre" type="datetime-local" required />
+
+
+
+          <div class="actions">
+            <button type="submit">Crear asamblea</button>
+            <button type="button" id="cancelar">Cancelar</button>
+          </div>
+
+          <p class="msg" id="msg-asamblea"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <script src="asambleas.js"></script>
+</body>
+</html>

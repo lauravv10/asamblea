@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil - AssemblyHub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <section id="perfil" class="panel">
+    <div class="perfil-container">
+      <h1 class="title">Actualizar datos personales</h1>
+      <div class="card">
+        <form id="form-perfil">
+          <input name="primerNombre" placeholder="Primer nombre *" required />
+          <input name="segundoNombre" placeholder="Segundo nombre" />
+          <input name="primerApellido" placeholder="Primer apellido *" required />
+          <input name="segundoApellido" placeholder="Segundo apellido" />
+
+          <!-- Tipo de documento bloqueado -->
+          <label>Tipo de documento:
+            <select name="tipoDocumento" disabled>
+              <option value="">-- Seleccionar --</option>
+              <option value="CC">Cédula de ciudadanía</option>
+              <option value="TI">Tarjeta de identidad</option>
+              <option value="CE">Cédula de extranjería</option>
+              <option value="PAS">Pasaporte</option>
+            </select>
+          </label>
+
+          <!-- Documento y correo bloqueados -->
+<input name="documento" class="readonly-field" placeholder="Número de documento *" required readonly />
+<input name="correo" class="readonly-field" type="email" placeholder="Correo electrónico *" required readonly />
+
+          <hr>
+
+          <!-- Cambio de contraseña -->
+          <input name="contrasena" type="password" placeholder="Nueva contraseña (opcional)" />
+          <input name="confirm" type="password" placeholder="Confirmar nueva contraseña" />
+
+          <button type="submit">Guardar cambios</button>
+          <button type="button" id="cancelar">Cancelar</button>
+          <p class="msg" id="msg-perfil"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <script src="perfil.js"></script>
+</body>
+</html>

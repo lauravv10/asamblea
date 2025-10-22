@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resultados en Tiempo Real - AssemblyHub</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <section id="resultados" class="panel">
+    <div class="resultados-container">
+      <h1 class="title">📊 Resultados en Tiempo Real</h1>
+
+      <div class="stats">
+        <div class="stat"><strong>Pregunta actual:</strong> <span id="pregunta">Cargando...</span></div>
+        <div class="stat"><strong>Tiempo restante:</strong> <span id="tiempo">--</span></div>
+        <div class="stat"><strong>Votos emitidos:</strong> <span id="votos">0</span></div>
+        <div class="stat"><strong>% Participación:</strong> <span id="participacion">0%</span></div>
+      </div>
+
+      <div class="chart-container">
+        <canvas id="grafico"></canvas>
+      </div>
+
+      <div class="acciones">
+        <p id="alerta" class="alerta"></p>
+        <p><strong>Peso total de votos:</strong> <span id="pesoTotal">0</span></p>
+        <button id="btnActualizar" class="btn azul">Actualizar resultados</button>
+        <button id="btnCerrar" class="btn rojo">Cerrar votación</button>
+        <button id="btnSiguiente" class="btn verde" disabled>Siguiente pregunta</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="resultados.js"></script>
+</body>
+</html>

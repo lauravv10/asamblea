@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Historial de Resultados - AssemblyHub</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.29/jspdf.plugin.autotable.min.js"></script>
+</head>
+<body>
+
+  <section id="historial" class="panel">
+    <div class="historial-container">
+      <h1 class="title">Historial de Resultados</h1>
+      <div class="card">
+        <table id="tabla-historial">
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Tipo</th>
+              <th>Fecha inicio</th>
+              <th>Fecha cierre</th>
+              <th>Resultados</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Se cargan dinámicamente -->
+          </tbody>
+        </table>
+
+        <div class="actions">
+          <button id="btnExportExcel">📊 Exportar a Excel</button>
+          <button id="btnExportPDF">📄 Exportar a PDF</button>
+          <button id="btnVolver">Volver al Panel</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="historialResultados.js"></script>
+</body>
+</html>

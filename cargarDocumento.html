@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cargar Documento - AssemblyHub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="admin-header">
+    <h1>Carga de Documentos</h1>
+  </header>
+
+  <main class="upload-main">
+    <section class="upload-section">
+      <h2>Subir nuevo documento</h2>
+
+      <form id="form-documento" enctype="multipart/form-data">
+        <label>Nombre del documento *</label>
+        <input type="text" name="nombre" placeholder="Ej: Acta Asamblea" required>
+
+        <label>Tipo de documento *</label>
+        <select name="tipo" required>
+          <option value="">-- Seleccionar --</option>
+          <option value="PDF">PDF</option>
+          <option value="Imagen">Imagen</option>
+          <option value="Otro">Otro</option>
+        </select>
+
+        <label>Archivo *</label>
+        <input type="file" id="archivo" accept=".pdf,.png,.jpg,.jpeg" required>
+
+        <button type="submit">Subir Documento</button>
+        <p class="msg" id="msg-doc"></p>
+      </form>
+
+      <hr>
+
+      <h3>Historial de Validación</h3>
+      <table class="docs-table">
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Tipo</th>
+            <th>Fecha</th>
+            <th>Estado</th>
+            <th>Observaciones</th>
+          </tr>
+        </thead>
+        <tbody id="tabla-mis-docs"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="cargarDocumento.js"></script>
+</body>
+</html>

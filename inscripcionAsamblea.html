@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscripción a Asamblea - AssemblyHub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="admin-header">
+    <h1>Formulario de Inscripción a la Asamblea</h1>
+  </header>
+
+  <main class="inscripcion-main">
+    <section class="inscripcion-section">
+      <h2>Complete el formulario para inscribirse</h2>
+
+      <form id="form-inscripcion">
+        <label>Seleccione Asamblea *</label>
+        <select name="codigoAcceso" required id="asambleaSelect">
+          <option value="">-- Seleccionar Asamblea --</option>
+        </select>
+
+        <label>Primer Nombre *</label>
+        <input type="text" name="primerNombre" required>
+
+        <label>Primer Apellido *</label>
+        <input type="text" name="primerApellido" required>
+
+        <label>Tipo de Documento *</label>
+        <select name="tipoDocumento" required>
+          <option value="">-- Seleccionar --</option>
+          <option value="CC">Cédula de ciudadanía</option>
+          <option value="TI">Tarjeta de identidad</option>
+          <option value="CE">Cédula de extranjería</option>
+          <option value="PAS">Pasaporte</option>
+        </select>
+
+        <label>Número de Documento *</label>
+        <input type="text" name="documento" required>
+
+        <label>Correo Electrónico *</label>
+        <input type="email" name="correo" required>
+
+        <button type="submit">Inscribirse</button>
+        <p id="msg-inscripcion" class="msg"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="inscripcionAsamblea.js"></script>
+</body>
+</html>

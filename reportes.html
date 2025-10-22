@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reportes Históricos - AssemblyHub</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <section id="reportes" class="panel">
+    <div class="reportes-container">
+      <h1 class="title">Reportes Históricos de Votaciones</h1>
+      <div class="card">
+        <canvas id="graficaReportes" width="600" height="300"></canvas>
+        <div class="actions">
+          <button id="btnExportPNG">🖼️ Exportar gráfica a PNG</button>
+          <button id="btnVolver">Volver al Panel</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="reportes.js"></script>
+</body>
+</html>

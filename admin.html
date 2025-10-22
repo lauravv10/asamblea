@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Administrador - AssemblyHub</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <header class="admin-header">
+    <h1>Panel de Administración</h1>
+  </header>
+
+  <main class="admin-main">
+    <section class="welcome">
+      <h2 id="saludo">Bienvenido</h2>
+      <p>Seleccione una opción para continuar:</p>
+    </section>
+
+    <section class="cards">
+      <div class="card-option" onclick="location.href='perfil.html'">
+        <i class="fas fa-user-cog"></i>
+        <h3>Perfil</h3>
+        <p>Administre su información personal.</p>
+      </div>
+
+      <div class="card-option" onclick="location.href='asambleas.html'">
+        <i class="fas fa-plus-circle"></i>
+        <h3>Crear Asamblea</h3>
+        <p>Convocar oficialmente a los participantes.</p>
+      </div>
+
+      <div class="card-option" onclick="location.href='listaAsambleas.html'">
+        <i class="fas fa-list"></i>
+        <h3>Listado de Asambleas</h3>
+        <p>Revise las asambleas creadas.</p>
+      </div>
+
+      <div class="card-option" onclick="location.href='resultados.html'">
+        <i class="fas fa-chart-bar"></i>
+        <h3>Resultados</h3>
+        <p>Visualice votaciones y exporte reportes.</p>
+      </div>
+
+      <div class="card-option logout" id="logout">
+        <i class="fas fa-sign-out-alt"></i>
+        <h3>Cerrar Sesión</h3>
+        <p>Finalizar la sesión actual.</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Cargar nombre del admin
+const currentUser = JSON.parse(localStorage.getItem("currentUser") || "null");
+if (currentUser && currentUser.nombre) {
+  document.getElementById("saludo").textContent = `Bienvenido, ${currentUser.nombre}`;
+} else {
+  document.getElementById("saludo").textContent = "Bienvenido, Administrador";
+}
+
+    // Cerrar sesión
+    document.getElementById("logout").addEventListener("click", () => {
+      localStorage.removeItem("currentUser");
+      window.location.href = "home.html";
+    });
+  </script>
+
+</body>
+</html>

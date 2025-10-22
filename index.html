@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AssemblyHub - Registro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Registro en AssemblyHub</h1>
+    <form id="form-register" class="card">
+      <label>Primer nombre *</label>
+      <input type="text" name="primerNombre" required>
+
+      <label>Segundo nombre</label>
+      <input type="text" name="segundoNombre">
+
+      <label>Primer apellido *</label>
+      <input type="text" name="primerApellido" required>
+
+      <label>Segundo apellido</label>
+      <input type="text" name="segundoApellido">
+
+      <label>Tipo de documento *</label>
+      <select name="tipoDocumento" required>
+        <option value="">-- Seleccionar --</option>
+        <option value="CC">Cédula de ciudadanía</option>
+        <option value="TI">Tarjeta de identidad</option>
+        <option value="CE">Cédula de extranjería</option>
+        <option value="PAS">Pasaporte</option>
+      </select>
+
+      <label>Número de documento *</label>
+      <input type="text" name="documento" required>
+
+      <label>Correo electrónico *</label>
+      <input type="email" name="correo" required>
+
+      <label>Contraseña *</label>
+      <input type="password" name="contrasena" required>
+
+      <label>Confirmar contraseña *</label>
+      <input type="password" name="confirm" required>
+
+      <button type="submit">Registrar</button>
+      <p class="msg" id="msg"></p>
+    </form>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

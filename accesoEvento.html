@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acceso al Evento - AssemblyHub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="admin-header">
+    <h1>Acceso al Evento en Vivo</h1>
+  </header>
+
+  <main class="access-main">
+    <section class="access-section">
+      <h2>Ingrese sus datos para acceder</h2>
+
+      <form id="form-acceso">
+        <label>Código de acceso de la asamblea *</label>
+        <input type="text" name="codigoAcceso" placeholder="Ej: ASM-2025-01" required>
+
+        <label>Número de documento *</label>
+        <input type="text" name="documento" placeholder="Ingrese su número de documento" required>
+
+        <label>Código de verificación *</label>
+        <input type="text" name="codigoVerificacion" placeholder="Código recibido por correo" required>
+
+        <button type="submit">Ingresar al evento</button>
+        <p class="msg" id="msg-acceso"></p>
+      </form>
+
+      <hr>
+
+      <section id="info-evento" class="info-evento oculto">
+        <h3>Información del evento</h3>
+        <p><strong>Nombre:</strong> <span id="nombreAsamblea"></span></p>
+        <p><strong>Fecha y hora:</strong> <span id="fechaAsamblea"></span></p>
+        <p><strong>Estado:</strong> <span id="estadoAsamblea"></span></p>
+      </section>
+    </section>
+  </main>
+
+  <script src="accesoEvento.js"></script>
+</body>
+</html>
